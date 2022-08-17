@@ -12,7 +12,7 @@ rm -rf ./*
 # Make sure the Django version is up-to-date.
 pip install django --upgrade
 # Generate a new standard Django project in the current directory.
-django-admin startproject project_name .
+django-admin startproject example .
 # Push your changes to GitHub.
 git add .
 git commit -m "Django version"
